@@ -26,3 +26,4 @@ app.get("/phones/:id", (req, res) => {
 app.listen(port, () => {
   console.log(`Phone server is running:${port}`);
 });
+//for experiment something i just typing (lorem 10) and any thing which is no meaning actually
